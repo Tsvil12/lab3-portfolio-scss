@@ -1,0 +1,35 @@
+// Основные цвета
+$color-primary: #4a6fa5;
+$color-secondary: #166088;
+$color-accent: #ff6b6b;
+
+// Текст
+$text-primary: #333;
+$text-secondary: #666;
+$text-light: #fff;
+
+// Фоны
+$bg-light: #fff;
+$bg-dark: #1a1a2e;
+$bg-gray: #f5f5f5;
+
+// Шрифты
+$font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+$font-heading: 'Georgia', serif;
+
+// Размеры
+$font-size-base: 16px;
+$font-size-lg: 20px;
+$font-size-xl: 28px;
+
+// Отступы
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+
+// Тени
+$shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+// Брейкпоинты для адаптива
+$breakpoint-mobile: 768px;
+$breakpoint-tablet: 1024px;

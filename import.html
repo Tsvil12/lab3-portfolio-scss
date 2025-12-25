@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ru" class="light-theme">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио Цвиль Павел | SASS версия</title>
+    <!-- Подключаем скомпилированный CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts для красивого шрифта -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Переключатель темы -->
+    <div class="theme-switcher">
+        <button class="button button--small" id="themeToggle">
+            <span class="button__icon" id="themeIcon">🌙</span>
+            <span class="button__text">Тема</span>
+        </button>
+    </div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <h1 class="logo-text">Цвиль Павел</h1>
+                    <p class="logo-subtitle">Студент ФИТ-231</p>
+                </div>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">Обо мне</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#skills" class="nav__link">Навыки</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#projects" class="nav__link">Проекты</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link">Контакты</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main">
+        <!-- Герой-секция -->
+        <section class="hero section">
+            <div class="container">
+                <div class="hero__content">
+                    <div class="hero__text">
+                        <h2 class="hero__title">Веб-разработчик &amp; Студент</h2>
+                        <p class="hero__description">
+                            Создаю современные, адаптивные веб-приложения с использованием Vue.js, React и чистого JavaScript. Учусь на 2 курсе ФИТ.
+                        </p>
+                        <div class="hero__actions">
+                            <a href="#projects" class="button button--primary">
+                                <span class="button__icon"><i class="fas fa-code"></i></span>
+                                <span class="button__text">Мои проекты</span>
+                            </a>
+                            <a href="#contact" class="button button--secondary">
+                                <span class="button__icon"><i class="fas fa-envelope"></i></span>
+                                <span class="button__text">Связаться</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero__image">
+                        <div class="avatar">
+                            <i class="fas fa-user-circle avatar__icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Обо мне" -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section__title">Обо мне</h2>
+                <div class="about__content">
+                    <div class="card">
+                        <div class="card__header">
+                            <i class="fas fa-graduation-cap card__icon"></i>
+                            <h3 class="card__title">Образование</h3>
+                        </div>
+                        <div class="card__body">
+                            <p><strong>Университет:</strong> [Название твоего вуза]</p>
+                            <p><strong>Факультет:</strong> ФИТ</p>
+                            <p><strong>Группа:</strong> ФИТ-231</p>
+                            <p><strong>Курс:</strong> 2</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__header">
+                            <i class="fas fa-code card__icon"></i>
+                            <h3 class="card__title">Опыт разработки</h3>
+                        </div>
+                        <div class="card__body">
+                            <p>Изучаю веб-разработку более 1 года. Выполнил несколько учебных проектов:</p>
+                            <ul class="list">
+                                <li class="list__item">To-Do List на Vue 3</li>
+                                <li class="list__item">Сайт-визитка с jQuery</li>
+                                <li class="list__item">Портфолио на SASS/SCSS</li>
+                                <li class="list__item">[Другие твои проекты]</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card__header">
+                            <i class="fas fa-bullseye card__icon"></i>
+                            <h3 class="card__title">Цели</h3>
+                        </div>
+                        <div class="card__body">
+                            <p>Хочу стать full-stack разработчиком. В ближайших планах:</p>
+                            <ul class="list">
+                                <li class="list__item">Освоить React и Node.js</li>
+                                <li class="list__item">Создать полноценное SPA</li>
+                                <li class="list__item">Пройди стажировку в IT-компании</li>
+                                <li class="list__item">Сдать все лабы на отлично</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Навыки" -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section__title">Мои навыки</h2>
+                <div class="skills__grid">
+                    <div class="skill">
+                        <div class="skill__icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3 class="skill__title">HTML5</h3>
+                        <div class="skill__level">
+                            <div class="skill__bar" style="width: 90%;"></div>
+                        </div>
+                        <p class="skill__percentage">90%</p>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill__icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h3 class="skill__title">CSS3 / SASS</h3>
+                        <div class="skill__level">
+                            <div class="skill__bar" style="width: 85%;"></div>
+                        </div>
+                        <p class="skill__percentage">85%</p>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill__icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h3 class="skill__title">JavaScript</h3>
+                        <div class="skill__level">
+                            <div class="skill__bar" style="width: 80%;"></div>
+                        </div>
+                        <p class="skill__percentage">80%</p>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill__icon">
+                            <i class="fab fa-vuejs"></i>
+                        </div>
+                        <h3 class="skill__title">Vue.js</h3>
+                        <div class="skill__level">
+                            <div class="skill__bar" style="width: 75%;"></div>
+                        </div>
+                        <p class="skill__percentage">75%</p>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill__icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h3 class="skill__title">Git</h3>
+                        <div class="skill__level">
+                            <div class="skill__bar" style="width: 70%;"></div>
+                        </div>
+                        <p class="skill__percentage">70%</p>
+                    </div>
+                    
+                    <div class="skill">
+                        <div class="skill__icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="skill__title">SQL / MongoDB</h3>
+                        <div class="skill__level">
+                            <div class="skill__bar" style="width: 65%;"></div>
+                        </div>
+                        <p class="skill__percentage">65%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Проекты" -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section__title">Мои проекты</h2>
+                <div class="projects__grid">
+                    <div class="project-card">
+                        <div class="project-card__image">
+                            <i class="fas fa-tasks project-card__icon"></i>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">To-Do List на Vue 3</h3>
+                            <p class="project-card__description">
+                                Современное приложение для управления задачами с переключением тем, поиском и сохранением в localStorage.
+                            </p>
+                            <div class="project-card__tags">
+                                <span class="tag tag--vue">Vue 3</span>
+                                <span class="tag tag--js">JavaScript</span>
+                                <span class="tag tag--css">CSS3</span>
+                            </div>
+                            <a href="https://github.com/Tsvil12/lab6-todo-vue" target="_blank" class="button button--small">
+                                <span class="button__icon"><i class="fab fa-github"></i></span>
+                                <span class="button__text">Код на GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-card__image">
+                            <i class="fas fa-user-circle project-card__icon"></i>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Сайт-визитка с jQuery</h3>
+                            <p class="project-card__description">
+                                Первый учебный проект — адаптивный сайт-портфолио с использованием jQuery для анимаций.
+                            </p>
+                            <div class="project-card__tags">
+                                <span class="tag tag--html">HTML5</span>
+                                <span class="tag tag--jquery">jQuery</span>
+                                <span class="tag tag--responsive">Адаптив</span>
+                            </div>
+                            <a href="https://github.com/Tsvil12/lab1-portfolio-jquery" target="_blank" class="button button--small">
+                                <span class="button__icon"><i class="fab fa-github"></i></span>
+                                <span class="button__text">Код на GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card">
+                        <div class="project-card__image">
+                            <i class="fas fa-sass project-card__icon"></i>
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Портфолио на SASS</h3>
+                            <p class="project-card__description">
+                                Текущий проект — рефакторинг сайта с использованием SASS, переменных, миксинов и BEM-методологии.
+                            </p>
+                            <div class="project-card__tags">
+                                <span class="tag tag--sass">SASS/SCSS</span>
+                                <span class="tag tag--bem">BEM</span>
+                                <span class="tag tag--themes">Темы</span>
+                            </div>
+                            <a href="https://github.com/Tsvil12/lab3-portfolio-scss" target="_blank" class="button button--small">
+                                <span class="button__icon"><i class="fab fa-github"></i></span>
+                                <span class="button__text">Код на GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Контакты" -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section__title">Связаться со мной</h2>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__title">Email</h3>
+                                <p class="contact__text">tsvil.pavel@example.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__title">GitHub</h3>
+                                <p class="contact__text">github.com/Tsvil12</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h3 class="contact__title">Университет</h3>
+                                <p class="contact__text">[Название твоего вуза]</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__form">
+                        <form id="contactForm" class="form">
+                            <div class="form__group">
+                                <label for="name" class="form__label">Имя</label>
+                                <input type="text" id="name" class="form__input" placeholder="Ваше имя" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="email" class="form__label">Email</label>
+                                <input type="email" id="email" class="form__input" placeholder="Ваш email" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="message" class="form__label">Сообщение</label>
+                                <textarea id="message" class="form__textarea" rows="5" placeholder="Ваше сообщение..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="button button--primary">
+                                <span class="button__icon"><i class="fas fa-paper-plane"></i></span>
+                                <span class="button__text">Отправить сообщение</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__copyright">
+                    <p>&copy; 2024 Цвиль Павел. Все права защищены.</p>
+                    <p>Лабораторная работа №3: Введение в препроцессор стилей SASS</p>
+                </div>
+                <div class="footer__links">
+                    <a href="https://github.com/Tsvil12" target="_blank" class="footer__link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="footer__link">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                    <a href="#" class="footer__link">
+                        <i class="fab fa-vk"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript для переключения темы -->
+    <script>
+        // Элементы DOM
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const htmlElement = document.documentElement;
+        
+        // Проверяем сохранённую тему при загрузке
+        function initTheme() {
+            const savedTheme = localStorage.getItem('portfolio-theme') || 'light';
+            
+            if (savedTheme === 'dark') {
+                htmlElement.classList.replace('light-theme', 'dark-theme');
+                themeIcon.textContent = '☀️';
+            } else {
+                htmlElement.classList.replace('dark-theme', 'light-theme');
+                themeIcon.textContent = '🌙';
+            }
+        }
+        
+        // Переключение темы
+        function toggleTheme() {
+            const isDark = htmlElement.classList.contains('dark-theme');
+            
+            if (isDark) {
+                // Переключаем на светлую
+                htmlElement.classList.replace('dark-theme', 'light-theme');
+                themeIcon.textContent = '🌙';
+                localStorage.setItem('portfolio-theme', 'light');
+            } else {
+                // Переключаем на тёмную
+                htmlElement.classList.replace('light-theme', 'dark-theme');
+                themeIcon.textContent = '☀️';
+                localStorage.setItem('portfolio-theme', 'dark');
+            }
+        }
+        
+        // Обработчик отправки формы (имитация)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert('Сообщение отправлено! (Это демо-версия)');
+            document.getElementById('contactForm').reset();
+        }
+        
+        // Инициализация при загрузке
+        document.addEventListener('DOMContentLoaded', () => {
+            initTheme();
+            
+            // Назначаем обработчики
+            themeToggle.addEventListener('click', toggleTheme);
+            document.getElementById('contactForm').addEventListener('submit', handleFormSubmit);
+            
+            // Плавная прокрутка для ссылок
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.light-theme {
+  --bg-color: #{$bg-light};
+  --text-color: #{$text-primary};
+  --card-bg: #{$bg-gray};
+  --border-color: #ddd;
+  
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  
+  .card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+  }
+}

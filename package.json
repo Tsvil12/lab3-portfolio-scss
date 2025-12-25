@@ -1,0 +1,6 @@
+"scripts": {
+  "sass:dev": "sass --watch scss:css",
+  "sass:prod": "sass --no-source-map --style compressed scss:css",
+  "build": "sass --no-source-map --style compressed scss:css",
+  "watch": "sass --watch scss:css"
+}

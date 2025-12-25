@@ -1,0 +1,27 @@
+.button {
+  @include button-styles($color-primary, $text-light);
+  display: inline-block;
+  text-align: center;
+
+  // Модификатор BEM
+  &--secondary {
+    @include button-styles($color-secondary, $text-light);
+  }
+
+  &--accent {
+    @include button-styles($color-accent, $text-light);
+  }
+
+  // Вложенность (до 3 уровней как требует задание)
+  &__icon {
+    margin-right: $spacing-sm;
+    
+    &--large {
+      font-size: 1.2em;
+    }
+  }
+  
+  &__text {
+    font-weight: 600;
+  }
+}

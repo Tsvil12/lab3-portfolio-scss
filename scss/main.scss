@@ -1,0 +1,16 @@
+// Utils
+@import 'utils/variables';
+@import 'utils/mixins';
+
+// Base
+@import 'base/reset';
+@import 'base/typography';
+
+// Themes
+@import 'themes/light';
+@import 'themes/dark';
+
+// Components
+@import 'components/buttons';
+
+// Твои дополнительные стили можно добавить сюда
